@@ -1,0 +1,7 @@
+metric,comparison,effect,ci_95,relative_lift,p_holm
+conversion,mens vs control,+0.68 pp,+0.50 to +0.86 pp,+119%,4.569670501786629e-13
+conversion,womens vs control,+0.31 pp,+0.15 to +0.47 pp,+54%,0.00031421025821336897
+conversion,mens vs womens,+0.37 pp,+0.17 to +0.57 pp,+42%,0.00031421025821336897
+spend per customer,mens vs control,+0.77 $,+0.49 to +1.05 $,+118%,3.4914449046764456e-07
+spend per customer,womens vs control,+0.42 $,+0.17 to +0.68 $,+65%,0.0022587942047264946
+spend per customer,mens vs womens,+0.35 $,+0.03 to +0.66 $,+32%,0.030468651185299227
